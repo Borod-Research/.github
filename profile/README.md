@@ -22,7 +22,7 @@ The lab's public codebase is currently being structured from internal R&D protot
 | Workstream | Planned Artifact | Target Stack | Stage |
 | :--- | :--- | :--- | :--- |
 | **01. Theoretical Log** | Mathematical derivations, paper replications, and simulation notebooks ([`research-notes`](https://github.com/Borod-Research/research-notes)) | `LaTeX` `Python` `NumPy/SciPy` | `Active` |
-| **02. Sequential Inference** | Online change-point detection (CUSUM / E-processes) & adaptive conformal prediction (`seq-change-conformal`) | `C++20` `Python` `pybind11` | `In Development` |
+| **02. Sequential Inference** | Zero-allocation e-CUSUM change-point detection (33.8 ns) & adaptive conformal inference ([`seq-change-conformal`](https://github.com/Borod-Research/seq-change-conformal)) | `C++20` `Python` `nanobind` | `Released (v0.2.0)` |
 | **03. Geometric Filtering** | Lie group state estimation (SO(3) / SE(3)), Invariant EKF, and robust M-estimators (`manifold-state-est`) | `C++20` `Eigen` | `In Development` |
 | **04. Deterministic Streams** | Zero-allocation binary telemetry parsing (MAVLink/UBX) & HMAC verification (`deterministic-telemetry`) | `C++20` `Linux` | `Queued` |
 | **05. Edge Signal ML** | Low-latency FFT feature extraction and compact neural audio inference (`edge-spectral-inference`) | `C++` `ONNX` `JS` | `Queued` |
