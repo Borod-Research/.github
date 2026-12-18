@@ -21,7 +21,7 @@ The lab's public codebase is currently being structured from internal R&D protot
 
 | Workstream | Planned Artifact | Target Stack | Stage |
 | :--- | :--- | :--- | :--- |
-| **01. Theoretical Log** | Mathematical derivations, paper replications, and simulation notebooks (`research-notes`) | `LaTeX` `Python` `NumPy/SciPy` | `Preparing Release` |
+| **01. Theoretical Log** | Mathematical derivations, paper replications, and simulation notebooks (`research-notes`) | `LaTeX` `Python` `NumPy/SciPy` | `[Active](https://github.com/Borod-Research/research-notes)` |
 | **02. Sequential Inference** | Online change-point detection (CUSUM / E-processes) & adaptive conformal prediction (`seq-change-conformal`) | `C++20` `Python` `pybind11` | `In Development` |
 | **03. Geometric Filtering** | Lie group state estimation (SO(3) / SE(3)), Invariant EKF, and robust M-estimators (`manifold-state-est`) | `C++20` `Eigen` | `In Development` |
 | **04. Deterministic Streams** | Zero-allocation binary telemetry parsing (MAVLink/UBX) & HMAC verification (`deterministic-telemetry`) | `C++20` `Linux` | `Queued` |
